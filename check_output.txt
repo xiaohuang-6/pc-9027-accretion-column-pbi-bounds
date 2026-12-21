@@ -1,0 +1,25 @@
+PC-9027 VERIFICATION PASSED
+flint_version: 0.9.0 dps=50
+hygiene_files_checked: 10
+proof_md_claims_checked: 39
+theorem1: min_mob_p4=20114688 min_mob_dL=25700
+theorem2: tau_rel_inf=[[1200.9914888142697505857085621795599684702953647120 +/- 6.47e-48], [1200.9914888142697505857085621795622441803093952690 +/- 4.02e-47]]
+hpc_summary: rows=16384 dL_pos=7715/8192 dH_neg=8192/8192 h_min=0.404759
+theorem3_4_5_6: ALL_PASS
+tamper_tests_rejected: 16/16
+  rejected: proof_md_C_inf_typo
+  rejected: T1_quartic_lead
+  rejected: T1_C_inf_factor
+  rejected: T1_h_inf_tight
+  rejected: T2_H3_shift_1_100
+  rejected: T2_tau_rel_tight
+  rejected: T3_ar1_rho_98
+  rejected: T3_hpc_dH_flip
+  rejected: T3_abl_bias_edit
+  rejected: T4_K_plus_shift
+  rejected: T4_bg_ratio_1_3
+  rejected: T5_crossing_swap
+  rejected: T6_mu_sign_flip
+  rejected: T6_B_conf_lo_tight
+  rejected: hygiene_private_tok
+  rejected: hygiene_trailing_ws

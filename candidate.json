@@ -1,0 +1,111 @@
+{
+  "problem": "PC-9027",
+  "problem_id_padded": "PC-009027",
+  "title": "Exact stability, opacity-driven acoustic overstability, magnetic Rosseland bounds, pair-instability thresholds, and 16,384-trajectory audit for supercritical accretion columns (partial result)",
+  "field": "astrophysics",
+  "tier": "research_frontier",
+  "result_type": "partial_result",
+  "open_problem_status": "Full 3D multi-frequency polarized RRMHD accretion column problem with resolved photon bubbles, nuclear reactions, neutrino transport, and non-LTE kinetics remains open.",
+  "overlap_check": {
+    "github_repo": "OpenRSI-Foundation/physics-commons",
+    "checked_date": "2026-12-21",
+    "github_search_counts": {
+      "9027": 0,
+      "PC-9027": 0,
+      "PC-009027": 0,
+      "supercritical accretion": 0,
+      "accretion column": 0,
+      "photon-bubble": 4,
+      "photon bubble": 4
+    },
+    "unrelated_photon_bubble_issues": [16, 2322, 2342, 3151],
+    "commons_contributions_data_hits": {
+      "problems": 354,
+      "solutions": 1575,
+      "hits": 0
+    },
+    "commons_contributions_submission_hits": {
+      "problems": 427,
+      "solutions": 1767,
+      "hits": 0
+    }
+  },
+  "primary_sources_verified": [
+    "arXiv:2204.14185",
+    "arXiv:2506.02288",
+    "arXiv:2207.12312",
+    "arXiv:2307.02410",
+    "arXiv:2510.25762",
+    "arXiv:2109.01263v2",
+    "arXiv:2206.13759v2",
+    "arXiv:2210.06616v2",
+    "arXiv:1801.04810v2",
+    "arXiv:1904.04604v2",
+    "arXiv:2210.09995v1",
+    "arXiv:2608.20876v1"
+  ],
+  "proved_claims": [
+    "Theorem 1: Exact quartic equilibrium, Descartes uniqueness, universal height interval (h_0, h_inf), Mobius monotonicity, and finite luminosity saturation ceiling 10*h_inf*(1+B^2) of the solve.cpp surrogate ODE.",
+    "Theorem 2: Exact r- and B-independence of the 4x4 Jacobian spectrum and global-parameter no-Hopf theorem via exact integer Routh-Hurwitz positivity on [1/6, 32], plus certified slow relaxation times up to tau_rel(h_inf) in [1200.991488, 1200.991489].",
+    "Theorem 3: Exact AR(1) stationarity N(0,1), lognormal unit mean and variance exp(9/25)-1, strict Jensen boost and homogenized equilibrium arb bounds, and non-convergence of fixed-rho=0.99 forcing as dt->0.",
+    "Theorem 4: Complete Bilharz-Frank stability classification of arXiv:2307.02410 Eq. (B3) and arXiv:2109.01263 Eq. (A18), including universal no-stabilization for Theta_T=0, exact viscous peak matching l_vis, overlooked vertical acoustic overstability for Theta_T<0 on 0<K<K_+(M_0,|Theta_T|), and a 4/3x static-background energy-divergence consistency obstruction.",
+    "Theorem 5: Exact mode crossover x=x_ce/sqrt(3), universal pointwise positivity of chi_eff=2*chi_{R,par}-chi_{R,perp}, two-term large-x_ce asymptotics, and certified arb/acb.integral bounds for peak chi_eff(2.581), crossing reversal x_ce* in [5.15, 5.16], and Theta_T(2) < -0.50, Theta_T(6) > 2.40.",
+    "Theorem 6: Universal Landau-quantized Fermi-Dirac bound -1 < Theta_rho < 0 under pair creation (destabilizing vertical rapid-diffusion modes), certified B_conf in [2.51758889, 2.51758890]e13 T_10^2 G, regime separation of arXiv:2506.02288 Table 1 from the neutrino-pulsar regime, and 1/x_ce LTE thermalization shift."
+  ],
+  "hpc_dataset": {
+    "total_realizations": 16384,
+    "failed": 0,
+    "cases": 8,
+    "replicates_per_case": 2048,
+    "raw_total_bytes": 56421621,
+    "gz_total_bytes": 22449563,
+    "archive_file": "hpc_summary.json.gz",
+    "archive_bytes": 1393655,
+    "archive_sha256": "735f43addedaf74a1c36838473e74dd1ee645cc91a8af9f08218e36f6b5e9239",
+    "shards": [
+      {
+        "filename": "results_0.json",
+        "raw_bytes": 14294483,
+        "raw_sha256": "f8d001f2b83e64ff80cb3fe389178bd96d79473f6c74decb63475272fd36308a",
+        "gz_bytes": 4336293,
+        "gz_sha256": "1639200daca2e84ddb9e073b21428af679a0194cba9966b5ea0e48a3c1475c28"
+      },
+      {
+        "filename": "results_1.json",
+        "raw_bytes": 13916329,
+        "raw_sha256": "91bd078f531d30e27a72271abea7d08a9000dd4ae64b3e91981df73f453b83d4",
+        "gz_bytes": 5683340,
+        "gz_sha256": "45afd9d726a6a01d9c752964229b99888a532ca8f515f7d892726702c9c0a5f2"
+      },
+      {
+        "filename": "results_2.json",
+        "raw_bytes": 14293013,
+        "raw_sha256": "98a78a04afef7d38a1ee2b9aa2d57d22c1a54031e66676730fe0be3493723bed",
+        "gz_bytes": 6223947,
+        "gz_sha256": "a1d97029f0d4a6e8f1cbc1b6e7874863b79aeb00471abadf82589f2d98618663"
+      },
+      {
+        "filename": "results_3.json",
+        "raw_bytes": 13917796,
+        "raw_sha256": "5e758a7af71541c1c3d7b63f664f9a00ca8d6b3710958784ba7e793ecc631008",
+        "gz_bytes": 6205983,
+        "gz_sha256": "4821ad3d63ac642e4459bb8a8078d4dae74eabc69f732a505ee1b12981bb6eb3"
+      }
+    ]
+  },
+  "artifacts": {
+    "solve.cpp": {
+      "bytes": 6915,
+      "sha256": "86a3cd2ecdfbf149ba3e4c46275ddcad9a217bef7a09dcd5df12d0bc195a8beb"
+    },
+    "ablations.cpp": {
+      "bytes": 5332,
+      "sha256": "608ebf0dc3963d140f53151c276272906eb48b55e25743ecf35905e2f4b69a40"
+    },
+    "ablations_data.json": {
+      "bytes": 5709,
+      "sha256": "1b8ec7f12798e6ce7673cacc2573b6f4c80f736a3f1403bd6ca6075e2e553d8a"
+    }
+  },
+  "verifier": "verify.sh"
+}
